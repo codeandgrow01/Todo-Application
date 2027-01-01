@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Daily Tasks</title>
+</head>
+<body>
+    <main class="container"
+    <header>
+        <h1>My Daily Tasks</h1>
+        <p>Organize and track your daily tasks</p>
+    </header>
+    <section>
+        <form class="task-form">
+            <input type=" placeholder="Task title">
+            <input type="date" required>
+            <select required>
+                <option value="">Select Priority</option>
+                <option>Low</option>
+                <option>Medium</option>
+                <option>High</option>
+            </select>
+            <button type="submit">Add Task</button>
+    </form>
+    </section>
+    <section class="filters">
+        <button class="active">All</button>
+        <button>Active</button>
+        <button>Completed</button>
+    </section>
+    <section>
+        <ul class="task-list">
+            <li  class="task">
+                <input type="checkbook">
+                <span class="title">Complete HTML assignment</span>
+                <span class="Priority high">High</span>
+                <span class="date">2027-01-02</span>
+                <button>Edit</button>
+                <button class="delete">Delete</button>
+            </li>
+            <li class="task Completed">
+                <input type="checkbook" checked>
+                <span class="title">Watch React lecture</span>
+                <span class="Priority medium">Medium</span>
+                <span class="date">2027-01-01</span>
+                <button>Edit</button>
+                <button class="delete">Delete</button>
+            </li>
+            <li class="task">
+                <input type="checkbox">
+                <span class="title">Practice CSS Flexbox</span>
+                <span class="Priority low">Low</span>
+                <span class="date">2027-01-03</span>
+                <button>Edit</button>
+                <button class="delete">Delete</button>
+            </li>
+             <li  class="task">
+                <input type="checkbook">
+                <span class="title">Setup github account</span>
+                <span class="Priority high">High</span>
+                <span class="date">2027-01-01</span>
+                <button>Edit</button>
+                <button class="delete">Delete</button>
+            </li>
+            <li class="task">
+                <input type="checkbook">
+                <span class="title">Revise javascript basics</span>
+                <span class="Priority medium">Medium</span>
+                <span class="date">2027-01-04</span>
+                <button>Edit</button>
+                <button class="delete">Delete</button>
+            </li>
+        </ul>
+    </section>
+    </main>
+</body>
+</html>
